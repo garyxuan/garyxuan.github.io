@@ -1,0 +1,30 @@
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#fff, #1c1c1e);
+  --ink: light-dark(#201c31, #f4f1ff);
+  --muted: light-dark(#57546a, #bfbbce);
+  --accent: light-dark(#503ac0, #c1b6ff);
+  --border: light-dark(#e9e7f0, #39393e);
+  background: light-dark(#f2f2f7, #000);
+  color: var(--ink);
+  font: -apple-system-body;
+}
+body { margin: auto; max-width: 42rem; padding: 1rem 1.1rem 2rem; line-height: 1.65; overflow-wrap: anywhere }
+h1, h2, summary { font-weight: 650; line-height: 1.4; margin: 0 }
+h1 { font-size: 1.45rem; letter-spacing: -.02em }
+h2 { font-size: 1.12rem }
+p { margin: .55rem 0 0; color: var(--muted) }
+header { padding: .3rem .25rem .55rem }
+header small { font-weight: 600; color: var(--accent) }
+header small::before {
+  content: ""; display: inline-block; width: .37rem; height: .37rem;
+  margin-right: .48rem; border: .27rem solid; border-radius: 50%; vertical-align: -.1rem;
+}
+section, footer { margin-top: .95rem; background: var(--paper); border-radius: 1.15rem; padding: 1rem 1.1rem }
+.faq { padding-block: .15rem }
+details + details { border-top: 1px solid var(--border) }
+summary { padding: 1rem 0; cursor: pointer }
+summary::marker { color: var(--accent) }
+details p { margin: -.35rem 0 1rem }
+a { display: inline-block; font-weight: 600; color: var(--accent); padding: .6rem 0; text-underline-offset: .2rem }
+footer small { display: block; color: var(--muted) }
